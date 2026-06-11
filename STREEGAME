@@ -1,0 +1,3 @@
+cd /d/PVPGame
+     git remote set-url origin https://github.com/stevenandyassy/street-duel.git
+     git push -u origin master
